@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package patient;
+
+service PatientService {
+  rpc GetPatient (PatientRequest) returns (PatientResponse);
+}
+
+message PatientRequest {
+  int32 id = 1;
+}
+
+message PatientResponse {
+  int32 id = 1;
+  string name = 2;
+  int32 age = 3;
+}
